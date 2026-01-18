@@ -1,0 +1,28 @@
+{
+  "name": "KhataGenius Pro",
+  "short_name": "KhataGenius",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaffea",
+  "theme_color": "#2ecc71",
+  "description": "Smart Khata & Account Settler with shop-wise learning, quick items, WhatsApp receipts and offline support.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
